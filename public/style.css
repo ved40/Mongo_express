@@ -1,0 +1,16 @@
+.chat {
+    background-color: aliceblue;
+    border-radius: 1rem;
+    display: inline-block;
+}
+
+.msg {
+    background-color: dodgerblue;
+    color: white;
+    width: fit-content;
+
+}
+
+* {
+    margin: 0.5rem;
+}
